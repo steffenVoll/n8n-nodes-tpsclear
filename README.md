@@ -2,7 +2,7 @@
 
 An [n8n](https://n8n.io/) community node for [TPSClear](https://tpsclear.co.uk). It screens UK phone numbers against the TPS and CTPS registers from inside a workflow, keeps your suppression and consent lists in step with your CRM, and reads your API usage.
 
-TPSClear is a UK phone-number screening service. Register data is supplied through our licensed data partners, and every verdict is logged with an audit record you can quote if a call is ever questioned.
+TPSClear is a UK phone-number screening service. Screening runs directly on our own copy of the registers, as a direct DMA licensee, and every verdict is logged with an audit record you can quote if a call is ever questioned.
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/sustainable-use-license/) workflow automation platform.
 
